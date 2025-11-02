@@ -1,0 +1,15 @@
+com\ejemplo\hexagonal\domain\ports\out\ProductRepositoryPort.class
+com\ejemplo\hexagonal\domain\model\Product.class
+com\ejemplo\hexagonal\HexagonalApplication.class
+com\ejemplo\hexagonal\infrastructure\mappers\ProductMapper.class
+com\ejemplo\hexagonal\application\services\ProductService.class
+com\ejemplo\hexagonal\infrastructure\adapters\JpaProductRepositoryAdapter.class
+com\ejemplo\hexagonal\infrastructure\config\GlobalExceptionHandler.class
+com\ejemplo\hexagonal\infrastructure\config\GlobalExceptionHandler$ErrorResponse.class
+com\ejemplo\hexagonal\infrastructure\adapters\rest\ProductController.class
+com\ejemplo\hexagonal\infrastructure\entities\ProductEntity.class
+com\ejemplo\hexagonal\infrastructure\config\DataLoader.class
+com\ejemplo\hexagonal\infrastructure\repositories\JpaProductRepository.class
+com\ejemplo\hexagonal\domain\ports\in\ProductServicePort.class
+com\ejemplo\hexagonal\application\dtos\ProductRequest.class
+com\ejemplo\hexagonal\application\dtos\ProductResponse.class
